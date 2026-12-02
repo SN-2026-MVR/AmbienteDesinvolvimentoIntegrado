@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-30"
+    "start": "2026-12-02",
+    "end": "2027-01-01"
   },
-  "count": 94502,
+  "count": 95396,
   "pipeline": {
     "batches": 5,
     "errors": 0,
@@ -52,15 +52,16 @@
       "LFPG",
       "LIMC",
       "LIRF",
+      "LLBG",
       "LPPR",
       "LPPT",
       "LSZH",
       "LTFM",
       "MDPC",
-      "MDSD",
       "MMMX",
+      "MMSM",
+      "MMUN",
       "MPTO",
-      "MUHA",
       "OMDB",
       "OMDW",
       "OTHH",
@@ -77,7 +78,6 @@
       "SAWG",
       "SAWH",
       "SAZN",
-      "SAZS",
       "SBAC",
       "SBAE",
       "SBAQ",
@@ -143,7 +143,6 @@
       "SBMY",
       "SBNF",
       "SBNM",
-      "SBOI",
       "SBPA",
       "SBPB",
       "SBPF",
@@ -200,6 +199,8 @@
       "SIMK",
       "SJZA",
       "SKBO",
+      "SKCG",
+      "SKLT",
       "SKRG",
       "SLCB",
       "SLLP",
@@ -226,6 +227,7 @@
       "SNVS",
       "SOCA",
       "SPJC",
+      "SPQT",
       "SPZO",
       "SSBL",
       "SSBZ",
@@ -252,11 +254,14 @@
       "SYCJ",
       "TFFF",
       "TJBQ",
+      "TNCA",
       "TNCC",
+      "VCBI",
+      "VVNB",
       "ZBAA"
     ],
-    "records": 94502,
-    "completed_at": "2026-11-30T19:17:00",
+    "records": 95396,
+    "completed_at": "2026-12-02T02:35:55",
     "status": "concluído"
   },
   "flights": [
@@ -265,8 +270,8 @@
       "operator": "TAP",
       "origin": "SBMO",
       "destination": "SBSG",
-      "departure": "2026-12-01T23:45",
-      "arrival": "2026-12-02T00:50",
+      "departure": "2026-12-03T23:45",
+      "arrival": "2026-12-04T00:50",
       "status": "Programado"
     },
     {
@@ -283,26 +288,8 @@
       "operator": "TAP",
       "origin": "SBMO",
       "destination": "SBSG",
-      "departure": "2026-12-03T23:45",
-      "arrival": "2026-12-04T00:50",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0006",
-      "operator": "TAP",
-      "origin": "SBSG",
-      "destination": "LPPT",
-      "departure": "2026-12-06T02:00",
-      "arrival": "2026-12-06T09:20",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0006",
-      "operator": "TAP",
-      "origin": "SBSG",
-      "destination": "LPPT",
-      "departure": "2026-12-02T01:50",
-      "arrival": "2026-12-02T09:10",
+      "departure": "2026-12-08T23:45",
+      "arrival": "2026-12-09T00:50",
       "status": "Programado"
     },
     {
@@ -315,12 +302,21 @@
       "status": "Programado"
     },
     {
-      "flight_number": "0007",
+      "flight_number": "0006",
       "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBSG",
-      "departure": "2026-12-05T12:30",
-      "arrival": "2026-12-05T20:15",
+      "origin": "SBSG",
+      "destination": "LPPT",
+      "departure": "2026-12-09T01:50",
+      "arrival": "2026-12-09T09:10",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0006",
+      "operator": "TAP",
+      "origin": "SBSG",
+      "destination": "LPPT",
+      "departure": "2026-12-06T02:00",
+      "arrival": "2026-12-06T09:20",
       "status": "Programado"
     },
     {
@@ -337,17 +333,17 @@
       "operator": "TAP",
       "origin": "LPPT",
       "destination": "SBSG",
-      "departure": "2026-12-01T12:30",
-      "arrival": "2026-12-01T20:15",
+      "departure": "2026-12-05T12:30",
+      "arrival": "2026-12-05T20:15",
       "status": "Programado"
     },
     {
       "flight_number": "0007",
       "operator": "TAP",
-      "origin": "SBSG",
-      "destination": "SBMO",
-      "departure": "2026-12-05T21:15",
-      "arrival": "2026-12-05T22:20",
+      "origin": "LPPT",
+      "destination": "SBSG",
+      "departure": "2026-12-08T12:30",
+      "arrival": "2026-12-08T20:15",
       "status": "Programado"
     },
     {
@@ -364,8 +360,26 @@
       "operator": "TAP",
       "origin": "SBSG",
       "destination": "SBMO",
-      "departure": "2026-12-01T21:15",
-      "arrival": "2026-12-01T22:20",
+      "departure": "2026-12-05T21:15",
+      "arrival": "2026-12-05T22:20",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0007",
+      "operator": "TAP",
+      "origin": "SBSG",
+      "destination": "SBMO",
+      "departure": "2026-12-08T21:15",
+      "arrival": "2026-12-08T22:20",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0009",
+      "operator": "TAP",
+      "origin": "LPPT",
+      "destination": "SBSG",
+      "departure": "2026-12-04T17:00",
+      "arrival": "2026-12-05T00:45",
       "status": "Programado"
     },
     {
@@ -391,26 +405,8 @@
       "operator": "TAP",
       "origin": "LPPT",
       "destination": "SBSG",
-      "departure": "2026-11-30T17:10",
-      "arrival": "2026-12-01T00:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0009",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBSG",
-      "departure": "2026-12-04T17:00",
-      "arrival": "2026-12-05T00:45",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0010",
-      "operator": "TAP",
-      "origin": "SBSG",
-      "destination": "LPPT",
-      "departure": "2026-11-30T02:25",
-      "arrival": "2026-11-30T09:45",
+      "departure": "2026-12-07T17:10",
+      "arrival": "2026-12-08T00:55",
       "status": "Programado"
     },
     {
@@ -427,6 +423,15 @@
       "operator": "TAP",
       "origin": "SBSG",
       "destination": "LPPT",
+      "departure": "2026-12-07T02:25",
+      "arrival": "2026-12-07T09:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0010",
+      "operator": "TAP",
+      "origin": "SBSG",
+      "destination": "LPPT",
       "departure": "2026-12-05T02:15",
       "arrival": "2026-12-05T09:35",
       "status": "Programado"
@@ -436,8 +441,8 @@
       "operator": "TAP",
       "origin": "SBSG",
       "destination": "LPPT",
-      "departure": "2026-12-01T02:25",
-      "arrival": "2026-12-01T09:45",
+      "departure": "2026-12-08T02:25",
+      "arrival": "2026-12-08T09:45",
       "status": "Programado"
     },
     {
@@ -445,35 +450,8 @@
       "operator": "TAP",
       "origin": "LPPT",
       "destination": "SBRF",
-      "departure": "2026-11-30T17:00",
-      "arrival": "2026-12-01T00:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0011",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBRF",
-      "departure": "2026-12-03T17:00",
-      "arrival": "2026-12-04T00:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0011",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBRF",
-      "departure": "2026-12-06T17:00",
-      "arrival": "2026-12-07T00:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0011",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBRF",
-      "departure": "2026-12-01T16:50",
-      "arrival": "2026-12-02T00:45",
+      "departure": "2026-12-04T17:00",
+      "arrival": "2026-12-05T00:55",
       "status": "Programado"
     },
     {
@@ -499,8 +477,35 @@
       "operator": "TAP",
       "origin": "LPPT",
       "destination": "SBRF",
-      "departure": "2026-12-04T17:00",
-      "arrival": "2026-12-05T00:55",
+      "departure": "2026-12-07T17:00",
+      "arrival": "2026-12-08T00:55",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0011",
+      "operator": "TAP",
+      "origin": "LPPT",
+      "destination": "SBRF",
+      "departure": "2026-12-03T17:00",
+      "arrival": "2026-12-04T00:55",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0011",
+      "operator": "TAP",
+      "origin": "LPPT",
+      "destination": "SBRF",
+      "departure": "2026-12-06T17:00",
+      "arrival": "2026-12-07T00:55",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0011",
+      "operator": "TAP",
+      "origin": "LPPT",
+      "destination": "SBRF",
+      "departure": "2026-12-08T16:50",
+      "arrival": "2026-12-09T00:45",
       "status": "Programado"
     },
     {
@@ -508,8 +513,8 @@
       "operator": "TAP",
       "origin": "SBRF",
       "destination": "LPPT",
-      "departure": "2026-11-30T02:25",
-      "arrival": "2026-11-30T09:55",
+      "departure": "2026-12-04T02:30",
+      "arrival": "2026-12-04T10:00",
       "status": "Programado"
     },
     {
@@ -517,35 +522,8 @@
       "operator": "TAP",
       "origin": "SBRF",
       "destination": "LPPT",
-      "departure": "2026-12-03T02:25",
-      "arrival": "2026-12-03T09:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0012",
-      "operator": "TAP",
-      "origin": "SBRF",
-      "destination": "LPPT",
-      "departure": "2026-12-05T02:25",
-      "arrival": "2026-12-05T09:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0012",
-      "operator": "TAP",
-      "origin": "SBRF",
-      "destination": "LPPT",
-      "departure": "2026-12-01T02:25",
-      "arrival": "2026-12-01T09:55",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0012",
-      "operator": "TAP",
-      "origin": "SBRF",
-      "destination": "LPPT",
-      "departure": "2026-12-06T02:25",
-      "arrival": "2026-12-06T09:55",
+      "departure": "2026-12-07T02:25",
+      "arrival": "2026-12-07T09:55",
       "status": "Programado"
     },
     {
@@ -562,26 +540,35 @@
       "operator": "TAP",
       "origin": "SBRF",
       "destination": "LPPT",
-      "departure": "2026-12-04T02:30",
-      "arrival": "2026-12-04T10:00",
+      "departure": "2026-12-05T02:25",
+      "arrival": "2026-12-05T09:55",
       "status": "Programado"
     },
     {
-      "flight_number": "0014",
-      "operator": "AMX",
-      "origin": "MMMX",
-      "destination": "SBGR",
-      "departure": "2026-12-06T02:55",
-      "arrival": "2026-12-06T12:40",
+      "flight_number": "0012",
+      "operator": "TAP",
+      "origin": "SBRF",
+      "destination": "LPPT",
+      "departure": "2026-12-03T02:25",
+      "arrival": "2026-12-03T09:55",
       "status": "Programado"
     },
     {
-      "flight_number": "0014",
-      "operator": "AMX",
-      "origin": "MMMX",
-      "destination": "SBGR",
-      "departure": "2026-12-04T02:55",
-      "arrival": "2026-12-04T12:40",
+      "flight_number": "0012",
+      "operator": "TAP",
+      "origin": "SBRF",
+      "destination": "LPPT",
+      "departure": "2026-12-08T02:25",
+      "arrival": "2026-12-08T09:55",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0012",
+      "operator": "TAP",
+      "origin": "SBRF",
+      "destination": "LPPT",
+      "departure": "2026-12-06T02:25",
+      "arrival": "2026-12-06T09:55",
       "status": "Programado"
     },
     {
@@ -598,8 +585,8 @@
       "operator": "AMX",
       "origin": "MMMX",
       "destination": "SBGR",
-      "departure": "2026-12-01T02:55",
-      "arrival": "2026-12-01T12:55",
+      "departure": "2026-12-06T02:55",
+      "arrival": "2026-12-06T12:40",
       "status": "Programado"
     },
     {
@@ -607,8 +594,17 @@
       "operator": "AMX",
       "origin": "MMMX",
       "destination": "SBGR",
-      "departure": "2026-11-30T02:55",
-      "arrival": "2026-11-30T12:55",
+      "departure": "2026-12-02T02:55",
+      "arrival": "2026-12-02T12:40",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0014",
+      "operator": "AMX",
+      "origin": "MMMX",
+      "destination": "SBGR",
+      "departure": "2026-12-08T02:55",
+      "arrival": "2026-12-08T12:40",
       "status": "Programado"
     },
     {
@@ -625,8 +621,35 @@
       "operator": "AMX",
       "origin": "MMMX",
       "destination": "SBGR",
-      "departure": "2026-12-02T02:55",
-      "arrival": "2026-12-02T12:40",
+      "departure": "2026-12-07T02:55",
+      "arrival": "2026-12-07T12:40",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0014",
+      "operator": "AMX",
+      "origin": "MMMX",
+      "destination": "SBGR",
+      "departure": "2026-12-04T02:55",
+      "arrival": "2026-12-04T12:40",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "THY",
+      "origin": "LTFM",
+      "destination": "SBGR",
+      "departure": "2026-12-08T06:55",
+      "arrival": "2026-12-08T20:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "AMX",
+      "origin": "SBGR",
+      "destination": "MMMX",
+      "departure": "2026-12-05T15:00",
+      "arrival": "2026-12-06T00:35",
       "status": "Programado"
     },
     {
@@ -636,6 +659,42 @@
       "destination": "SBGR",
       "departure": "2026-12-05T06:55",
       "arrival": "2026-12-05T20:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "THY",
+      "origin": "LTFM",
+      "destination": "SBGR",
+      "departure": "2026-12-02T06:55",
+      "arrival": "2026-12-02T20:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "THY",
+      "origin": "LTFM",
+      "destination": "SBGR",
+      "departure": "2026-12-06T06:55",
+      "arrival": "2026-12-06T20:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "AMX",
+      "origin": "SBGR",
+      "destination": "MMMX",
+      "departure": "2026-12-02T15:00",
+      "arrival": "2026-12-03T00:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "TAP",
+      "origin": "LPPT",
+      "destination": "SBRF",
+      "departure": "2026-12-05T23:20",
+      "arrival": "2026-12-06T07:20",
       "status": "Programado"
     },
     {
@@ -652,8 +711,8 @@
       "operator": "TAP",
       "origin": "LPPT",
       "destination": "SBRF",
-      "departure": "2026-12-05T23:20",
-      "arrival": "2026-12-06T07:20",
+      "departure": "2026-12-08T23:20",
+      "arrival": "2026-12-09T07:20",
       "status": "Programado"
     },
     {
@@ -670,89 +729,8 @@
       "operator": "AMX",
       "origin": "SBGR",
       "destination": "MMMX",
-      "departure": "2026-11-30T15:00",
-      "arrival": "2026-12-01T00:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "AMX",
-      "origin": "SBGR",
-      "destination": "MMMX",
-      "departure": "2026-12-04T15:00",
-      "arrival": "2026-12-05T00:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "AMX",
-      "origin": "SBGR",
-      "destination": "MMMX",
       "departure": "2026-12-06T15:00",
       "arrival": "2026-12-07T00:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "AMX",
-      "origin": "SBGR",
-      "destination": "MMMX",
-      "departure": "2026-12-01T15:00",
-      "arrival": "2026-12-02T00:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "AMX",
-      "origin": "SBGR",
-      "destination": "MMMX",
-      "departure": "2026-12-05T15:00",
-      "arrival": "2026-12-06T00:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBRF",
-      "departure": "2026-12-01T23:20",
-      "arrival": "2026-12-02T07:20",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "THY",
-      "origin": "LTFM",
-      "destination": "SBGR",
-      "departure": "2026-12-06T06:55",
-      "arrival": "2026-12-06T20:45",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "THY",
-      "origin": "LTFM",
-      "destination": "SBGR",
-      "departure": "2026-12-01T06:55",
-      "arrival": "2026-12-01T20:45",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "THY",
-      "origin": "LTFM",
-      "destination": "SBGR",
-      "departure": "2026-11-30T06:55",
-      "arrival": "2026-11-30T20:45",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "THY",
-      "origin": "LTFM",
-      "destination": "SBGR",
-      "departure": "2026-12-02T06:55",
-      "arrival": "2026-12-02T20:45",
       "status": "Programado"
     },
     {
@@ -769,8 +747,44 @@
       "operator": "AMX",
       "origin": "SBGR",
       "destination": "MMMX",
-      "departure": "2026-12-02T15:00",
-      "arrival": "2026-12-03T00:35",
+      "departure": "2026-12-08T15:00",
+      "arrival": "2026-12-09T00:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "AMX",
+      "origin": "SBGR",
+      "destination": "MMMX",
+      "departure": "2026-12-04T15:00",
+      "arrival": "2026-12-05T00:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "THY",
+      "origin": "LTFM",
+      "destination": "SBGR",
+      "departure": "2026-12-07T06:55",
+      "arrival": "2026-12-07T20:45",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "AMX",
+      "origin": "SBGR",
+      "destination": "MMMX",
+      "departure": "2026-12-07T15:00",
+      "arrival": "2026-12-08T00:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0015",
+      "operator": "THY",
+      "origin": "SBGR",
+      "destination": "SAEZ",
+      "departure": "2026-12-02T22:20",
+      "arrival": "2026-12-03T01:25",
       "status": "Programado"
     },
     {
@@ -796,17 +810,8 @@
       "operator": "THY",
       "origin": "SBGR",
       "destination": "SAEZ",
-      "departure": "2026-11-30T22:20",
-      "arrival": "2026-12-01T01:25",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0015",
-      "operator": "THY",
-      "origin": "SBGR",
-      "destination": "SAEZ",
-      "departure": "2026-12-01T22:20",
-      "arrival": "2026-12-02T01:25",
+      "departure": "2026-12-08T22:20",
+      "arrival": "2026-12-09T01:25",
       "status": "Programado"
     },
     {
@@ -823,8 +828,8 @@
       "operator": "THY",
       "origin": "SBGR",
       "destination": "SAEZ",
-      "departure": "2026-12-02T22:20",
-      "arrival": "2026-12-03T01:25",
+      "departure": "2026-12-07T22:20",
+      "arrival": "2026-12-08T01:25",
       "status": "Programado"
     },
     {
@@ -832,8 +837,8 @@
       "operator": "TAP",
       "origin": "SBRF",
       "destination": "LPPT",
-      "departure": "2026-12-06T08:50",
-      "arrival": "2026-12-06T16:20",
+      "departure": "2026-12-04T08:50",
+      "arrival": "2026-12-04T16:20",
       "status": "Programado"
     },
     {
@@ -841,8 +846,17 @@
       "operator": "THY",
       "origin": "SAEZ",
       "destination": "SBGR",
-      "departure": "2026-12-03T02:55",
-      "arrival": "2026-12-03T05:30",
+      "departure": "2026-12-07T02:55",
+      "arrival": "2026-12-07T05:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0016",
+      "operator": "THY",
+      "origin": "SAEZ",
+      "destination": "SBGR",
+      "departure": "2026-12-04T02:55",
+      "arrival": "2026-12-04T05:30",
       "status": "Programado"
     },
     {
@@ -852,24 +866,6 @@
       "destination": "SBGR",
       "departure": "2026-12-06T02:55",
       "arrival": "2026-12-06T05:30",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0016",
-      "operator": "THY",
-      "origin": "SAEZ",
-      "destination": "SBGR",
-      "departure": "2026-12-01T02:55",
-      "arrival": "2026-12-01T05:30",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0016",
-      "operator": "THY",
-      "origin": "SAEZ",
-      "destination": "SBGR",
-      "departure": "2026-11-30T02:55",
-      "arrival": "2026-11-30T05:30",
       "status": "Programado"
     },
     {
@@ -904,8 +900,8 @@
       "operator": "TAP",
       "origin": "SBRF",
       "destination": "LPPT",
-      "departure": "2026-12-04T08:50",
-      "arrival": "2026-12-04T16:20",
+      "departure": "2026-12-06T08:50",
+      "arrival": "2026-12-06T16:20",
       "status": "Programado"
     },
     {
@@ -913,8 +909,44 @@
       "operator": "THY",
       "origin": "SAEZ",
       "destination": "SBGR",
-      "departure": "2026-12-04T02:55",
-      "arrival": "2026-12-04T05:30",
+      "departure": "2026-12-03T02:55",
+      "arrival": "2026-12-03T05:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0016",
+      "operator": "THY",
+      "origin": "SAEZ",
+      "destination": "SBGR",
+      "departure": "2026-12-08T02:55",
+      "arrival": "2026-12-08T05:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0016",
+      "operator": "THY",
+      "origin": "SBGR",
+      "destination": "LTFM",
+      "departure": "2026-12-04T07:10",
+      "arrival": "2026-12-04T19:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0016",
+      "operator": "THY",
+      "origin": "SBGR",
+      "destination": "LTFM",
+      "departure": "2026-12-08T07:10",
+      "arrival": "2026-12-08T19:35",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0016",
+      "operator": "THY",
+      "origin": "SBGR",
+      "destination": "LTFM",
+      "departure": "2026-12-02T07:10",
+      "arrival": "2026-12-02T19:35",
       "status": "Programado"
     },
     {
@@ -949,44 +981,8 @@
       "operator": "THY",
       "origin": "SBGR",
       "destination": "LTFM",
-      "departure": "2026-12-01T07:10",
-      "arrival": "2026-12-01T19:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0016",
-      "operator": "THY",
-      "origin": "SBGR",
-      "destination": "LTFM",
-      "departure": "2026-11-30T07:10",
-      "arrival": "2026-11-30T19:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0016",
-      "operator": "THY",
-      "origin": "SBGR",
-      "destination": "LTFM",
-      "departure": "2026-12-02T07:10",
-      "arrival": "2026-12-02T19:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0016",
-      "operator": "THY",
-      "origin": "SBGR",
-      "destination": "LTFM",
-      "departure": "2026-12-04T07:10",
-      "arrival": "2026-12-04T19:35",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0017",
-      "operator": "TAP",
-      "origin": "LPPT",
-      "destination": "SBSL",
-      "departure": "2026-11-30T19:05",
-      "arrival": "2026-12-01T03:10",
+      "departure": "2026-12-07T07:10",
+      "arrival": "2026-12-07T19:35",
       "status": "Programado"
     },
     {
@@ -1001,10 +997,10 @@
     {
       "flight_number": "0017",
       "operator": "TAP",
-      "origin": "SBSL",
-      "destination": "SBFZ",
-      "departure": "2026-12-01T04:40",
-      "arrival": "2026-12-01T06:00",
+      "origin": "LPPT",
+      "destination": "SBSL",
+      "departure": "2026-12-07T19:05",
+      "arrival": "2026-12-08T03:10",
       "status": "Programado"
     },
     {
@@ -1019,10 +1015,10 @@
     {
       "flight_number": "0017",
       "operator": "TAP",
-      "origin": "SBFZ",
-      "destination": "LPPT",
-      "departure": "2026-12-01T07:30",
-      "arrival": "2026-12-01T14:50",
+      "origin": "SBSL",
+      "destination": "SBFZ",
+      "departure": "2026-12-08T04:40",
+      "arrival": "2026-12-08T06:00",
       "status": "Programado"
     },
     {
@@ -1035,39 +1031,12 @@
       "status": "Programado"
     },
     {
-      "flight_number": "0023",
-      "operator": "AEA",
-      "origin": "LEMD",
-      "destination": "SGAS",
-      "departure": "2026-12-06T22:45",
-      "arrival": "2026-12-07T10:30",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0023",
-      "operator": "AEA",
-      "origin": "LEMD",
-      "destination": "SGAS",
-      "departure": "2026-12-04T22:45",
-      "arrival": "2026-12-05T10:30",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0023",
-      "operator": "AEA",
-      "origin": "LEMD",
-      "destination": "SGAS",
-      "departure": "2026-11-30T22:45",
-      "arrival": "2026-12-01T10:30",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0023",
-      "operator": "AEA",
-      "origin": "LEMD",
-      "destination": "SGAS",
-      "departure": "2026-12-01T22:45",
-      "arrival": "2026-12-02T10:30",
+      "flight_number": "0017",
+      "operator": "TAP",
+      "origin": "SBFZ",
+      "destination": "LPPT",
+      "departure": "2026-12-08T07:30",
+      "arrival": "2026-12-08T14:50",
       "status": "Programado"
     },
     {
@@ -1084,8 +1053,8 @@
       "operator": "AEA",
       "origin": "LEMD",
       "destination": "SGAS",
-      "departure": "2026-12-03T22:45",
-      "arrival": "2026-12-04T10:30",
+      "departure": "2026-12-06T22:45",
+      "arrival": "2026-12-07T10:30",
       "status": "Programado"
     },
     {
@@ -1095,6 +1064,51 @@
       "destination": "SGAS",
       "departure": "2026-12-02T22:45",
       "arrival": "2026-12-03T10:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0023",
+      "operator": "AEA",
+      "origin": "LEMD",
+      "destination": "SGAS",
+      "departure": "2026-12-07T22:45",
+      "arrival": "2026-12-08T10:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0023",
+      "operator": "AEA",
+      "origin": "LEMD",
+      "destination": "SGAS",
+      "departure": "2026-12-03T22:45",
+      "arrival": "2026-12-04T10:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0023",
+      "operator": "AEA",
+      "origin": "LEMD",
+      "destination": "SGAS",
+      "departure": "2026-12-08T22:45",
+      "arrival": "2026-12-09T10:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0023",
+      "operator": "AEA",
+      "origin": "LEMD",
+      "destination": "SGAS",
+      "departure": "2026-12-04T22:45",
+      "arrival": "2026-12-05T10:30",
+      "status": "Programado"
+    },
+    {
+      "flight_number": "0024",
+      "operator": "AEA",
+      "origin": "SGAS",
+      "destination": "LEMD",
+      "departure": "2026-12-07T16:50",
+      "arrival": "2026-12-08T03:50",
       "status": "Programado"
     },
     {
@@ -1111,15 +1125,6 @@
       "operator": "AEA",
       "origin": "SGAS",
       "destination": "LEMD",
-      "departure": "2026-12-04T16:50",
-      "arrival": "2026-12-05T03:50",
-      "status": "Programado"
-    },
-    {
-      "flight_number": "0024",
-      "operator": "AEA",
-      "origin": "SGAS",
-      "destination": "LEMD",
       "departure": "2026-12-06T16:50",
       "arrival": "2026-12-07T03:50",
       "status": "Programado"
@@ -1129,8 +1134,8 @@
       "operator": "AEA",
       "origin": "SGAS",
       "destination": "LEMD",
-      "departure": "2026-12-01T16:50",
-      "arrival": "2026-12-02T03:50",
+      "departure": "2026-12-02T16:50",
+      "arrival": "2026-12-03T03:50",
       "status": "Programado"
     },
     {
@@ -1138,8 +1143,8 @@
       "operator": "AEA",
       "origin": "SGAS",
       "destination": "LEMD",
-      "departure": "2026-11-30T16:50",
-      "arrival": "2026-12-01T03:50",
+      "departure": "2026-12-08T16:50",
+      "arrival": "2026-12-09T03:50",
       "status": "Programado"
     },
     {
@@ -1156,8 +1161,8 @@
       "operator": "AEA",
       "origin": "SGAS",
       "destination": "LEMD",
-      "departure": "2026-12-02T16:50",
-      "arrival": "2026-12-03T03:50",
+      "departure": "2026-12-04T16:50",
+      "arrival": "2026-12-05T03:50",
       "status": "Programado"
     }
   ]
